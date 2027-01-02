@@ -1,0 +1,4 @@
+{
+  "ios": { "build": 109, "mandatory": false },
+  "android": { "build": 44, "mandatory": false }
+}
